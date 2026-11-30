@@ -29,20 +29,20 @@
   "claude": false,
   "links": [],
   "latest": {
-    "tag": "v0.18.4",
-    "name": "RepoTether 0.18.4",
-    "url": "https://github.com/lancard-aikawa/RepoTether/releases/tag/v0.18.4",
-    "date": "2026-11-16T07:49:23Z",
+    "tag": "v0.19.0",
+    "name": "RepoTether 0.19.0",
+    "url": "https://github.com/lancard-aikawa/RepoTether/releases/tag/v0.19.0",
+    "date": "2026-11-30T02:14:55Z",
     "assets": [
       {
-        "name": "RepoTether-0.18.4-win-x64.zip",
-        "url": "https://github.com/lancard-aikawa/RepoTether/releases/download/v0.18.4/RepoTether-0.18.4-win-x64.zip",
-        "size": 7350613
+        "name": "RepoTether-0.19.0-win-x64.zip",
+        "url": "https://github.com/lancard-aikawa/RepoTether/releases/download/v0.19.0/RepoTether-0.19.0-win-x64.zip",
+        "size": 7481338
       },
       {
-        "name": "RepoTether_0.18.4_x64-setup.exe",
-        "url": "https://github.com/lancard-aikawa/RepoTether/releases/download/v0.18.4/RepoTether_0.18.4_x64-setup.exe",
-        "size": 4541991
+        "name": "RepoTether_0.19.0_x64-setup.exe",
+        "url": "https://github.com/lancard-aikawa/RepoTether/releases/download/v0.19.0/RepoTether_0.19.0_x64-setup.exe",
+        "size": 4640467
       }
     ]
   }
