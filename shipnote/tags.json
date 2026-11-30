@@ -29,6 +29,16 @@
       "note": ""
     },
     {
+      "repo": "lancard-aikawa/ClaudeHistoryViewer",
+      "tag": "v1.1.1",
+      "date": "2026-11-30",
+      "release": true,
+      "post": "publish",
+      "by": "default",
+      "decided": "2026-11-30",
+      "note": ""
+    },
+    {
       "repo": "lancard-aikawa/WinTabDock",
       "tag": "v0.6.1",
       "date": "2026-11-26",
