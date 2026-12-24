@@ -20,6 +20,16 @@
   "tags": [
     {
       "repo": "lancard-aikawa/RepoTether",
+      "tag": "v0.22.2",
+      "date": "2026-12-24",
+      "release": true,
+      "post": "publish",
+      "by": "default",
+      "decided": "2026-12-24",
+      "note": ""
+    },
+    {
+      "repo": "lancard-aikawa/RepoTether",
       "tag": "v0.22.1",
       "date": "2026-12-22",
       "release": true,
